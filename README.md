@@ -12,6 +12,7 @@ Each skill is a self-contained folder. Install the ones you need.
 |---|---|
 | [`landing-page-design`](./skills/landing-page-design/SKILL.md) | Builds a landing page from scratch — intake questions, page structure, conversion copy, plus a full visual system (type, spacing, radius, motion) |
 | [`design-to-motion`](./skills/design-to-motion/SKILL.md) | Turns a static design into a pixel exact animated showcase — empty state to loaded, every visual acting out its story on a loop, background kept untouched, exported as an MP4 for X plus website and 800×500 GIFs |
+| [`design-md-library`](./skills/design-md-library/SKILL.md) | 84 DESIGN.md files (Linear, Stripe, Vercel, Apple, Airbnb, Spotify and more) with colour tokens, type scale, spacing and component rules, to use as references or as a template. From [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), MIT |
 
 More on the way. [Upgrading an existing site instead of building new?](https://github.com/elayadesign/redesign-skill) That one lives in its own repo since it predates this collection.
 
