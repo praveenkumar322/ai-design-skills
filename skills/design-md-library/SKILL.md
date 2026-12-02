@@ -12,7 +12,7 @@ Upstream: [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-des
 
 ## How to use
 
-1. Pick 2-3 references that fit the question; list them with `ls .claude/skills/design-md-library/brands`.
+1. Pick 2-3 references that fit the question; they are the folders in `brands/`, next to this file.
 2. Read only the sections you need (front matter tokens, then the relevant component section). The files are 4-30 KB each.
 3. Report what the references do and why, then translate the idea into the project's own tokens. Don't paste a reference's hex codes or fonts wholesale into a project with its own design system.
 
